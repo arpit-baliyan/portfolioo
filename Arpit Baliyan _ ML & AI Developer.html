@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Arpit Baliyan | ML &amp; AI Developer</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@500;700&amp;family=Space+Grotesk:wght@500;700&amp;display=swap" rel="stylesheet">
+<style>
+:root{--y:#ffe17c;--c:#171e19;--s:#b7c6c2;--w:#fff;--k:#000;--g:#272727;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:calc(5rem + env(safe-area-inset-top,0px))}
+body{margin:0;background:var(--w);color:var(--k);font-family:'DM Sans',system-ui,sans-serif;font-weight:500;line-height:1.55}
+h1,h2,h3,.logo{font-family:'Space Grotesk','Arial Black',system-ui,sans-serif;font-weight:700;letter-spacing:-.04em;line-height:1.02;margin:0}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 1.25rem}
+section{padding:5rem 0;border-bottom:2px solid var(--k)}
+.dots{background-color:var(--y);background-image:radial-gradient(rgba(0,0,0,.1) 2px,transparent 2px);background-size:32px 32px}
+header{position:fixed;top:0;left:0;right:0;z-index:20;background:var(--y);border-bottom:2px solid var(--k);padding-top:env(safe-area-inset-top,0px)}
+header .wrap{height:5rem;display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.logo{display:flex;align-items:center;gap:.6rem;font-size:1.6rem;text-decoration:none}
+.logo i{width:40px;height:40px;background:var(--k);color:var(--y);display:grid;place-items:center;font-style:normal;font-size:1.2rem}
+nav{display:flex;gap:1.5rem;font-weight:700}
+nav a{text-decoration:none}nav a:hover{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:2px}
+.btn{display:inline-block;padding:.9rem 1.6rem;border:2px solid var(--k);border-radius:.75rem;background:var(--k);color:var(--w);font-weight:700;text-decoration:none;box-shadow:8px 8px 0 0 var(--k);transition:all .2s cubic-bezier(.175,.885,.32,1.275)}
+.btn:hover{transform:translate(4px,4px);box-shadow:4px 4px 0 0 var(--k)}
+.btn.sm{padding:.6rem 1.1rem;box-shadow:4px 4px 0 0 var(--k)}.btn.sm:hover{transform:translate(4px,4px);box-shadow:0 0 0 0 var(--k)}
+.btn.w{background:var(--w);color:var(--k);box-shadow:4px 4px 0 0 var(--k)}.btn.w:hover{box-shadow:0 0 0 0 var(--k)}
+.hero{padding-top:9rem}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:3rem;align-items:center}
+.pill{display:inline-block;background:var(--w);border:2px solid var(--k);border-radius:999px;padding:.3rem .9rem;font-size:.8rem;font-weight:700;margin-bottom:1.2rem}
+h1{font-size:clamp(2.8rem,7vw,5.6rem)}
+.out{color:transparent;-webkit-text-stroke:2px var(--k)}
+.hero p{font-size:1.1rem;max-width:34rem;margin:1.5rem 0 2rem}
+.cta{display:flex;gap:1rem;flex-wrap:wrap}
+.mock{background:var(--w);border:2px solid var(--k);border-radius:1rem;box-shadow:12px 12px 0 0 var(--k);overflow:hidden}
+.bar{background:var(--k);padding:.6rem .9rem;display:flex;gap:.4rem}
+.bar b{width:12px;height:12px;border-radius:50%;background:#ff5f57}.bar b:nth-child(2){background:#febc2e}.bar b:nth-child(3){background:#28c840}
+.mg{padding:1rem;display:grid;grid-template-columns:1fr 1fr;gap:.8rem}
+.mg div{border:2px solid var(--k);border-radius:.6rem;padding:.8rem;background:var(--s)}
+.mg div.d{background:var(--c);color:var(--y)}.mg .full{grid-column:1/-1}
+.mg small{display:block;font-weight:700;opacity:.8}.mg strong{font-family:'Space Grotesk',sans-serif;font-size:1.8rem;letter-spacing:-.04em}
+.bars{display:flex;align-items:flex-end;gap:6px;height:70px;margin-top:.4rem}.bars span{flex:1;background:var(--y);border:2px solid var(--k)}
+.marq{background:var(--c);border-bottom:2px solid var(--k);overflow:hidden;white-space:nowrap;padding:1rem 0}
+.marq div{display:inline-block;animation:m 30s linear infinite;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:1.4rem;color:var(--s);opacity:.5}
+.marq span{margin:0 1.6rem}
+@keyframes m{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.marq div{animation:none}}
+h2{font-size:clamp(2rem,4.5vw,3.4rem);margin-bottom:2rem}
+.tag{font-weight:700;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;margin-bottom:.8rem}
+.about{display:grid;grid-template-columns:1.3fr 1fr;gap:3rem}
+.about p{margin:0 0 1rem;font-size:1.05rem}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.stat{border:2px solid var(--k);box-shadow:4px 4px 0 0 var(--k);padding:1.1rem;background:var(--y);border-radius:.75rem}
+.stat:nth-child(2){background:var(--s)}.stat:nth-child(3){background:var(--s)}
+.stat strong{display:block;font-family:'Space Grotesk',sans-serif;font-size:2.4rem;letter-spacing:-.04em;line-height:1}
+.stat span{font-size:.85rem;font-weight:700}
+#projects{background:var(--y);border-top:0}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+.card{background:var(--w);border:2px solid var(--k);box-shadow:4px 4px 0 0 var(--k);border-radius:.9rem;padding:1.4rem;display:flex;flex-direction:column;transition:transform .2s}
+.card:hover{transform:translate(-2px,-2px)}
+.ico{width:64px;height:64px;background:var(--s);border:2px solid var(--k);border-radius:.6rem;display:grid;place-items:center;font-family:'Space Grotesk',sans-serif;font-size:1.6rem;margin-bottom:1rem;transition:background .2s}
+.card:hover .ico{background:var(--y)}
+.card h3{font-size:1.5rem;margin-bottom:.3rem}
+.cat{font-size:.8rem;font-weight:700;margin-bottom:.8rem;opacity:.7}
+.card ul{margin:0 0 1rem;padding-left:1.1rem;font-size:.95rem;flex:1}
+.chips{display:flex;flex-wrap:wrap;gap:.4rem}
+.chips span{border:2px solid var(--k);border-radius:999px;padding:.1rem .6rem;font-size:.78rem;font-weight:700;background:var(--y)}
+#skills .card{box-shadow:8px 8px 0 0 var(--k)}
+#skills .card:nth-child(1){background:var(--s)}#skills .card:nth-child(2){background:var(--y)}
+#skills .chips span{background:var(--w);font-size:.9rem;padding:.25rem .8rem}
+#journey{background:var(--c);color:var(--w)}
+#journey h2{color:var(--y)}
+.tl{display:grid;grid-template-columns:repeat(5,1fr);gap:1rem;position:relative}
+.tl::before{content:"";position:absolute;top:36px;left:5%;right:5%;height:4px;background:var(--g)}
+.st{position:relative;text-align:center}
+.st .dot{width:72px;height:72px;border-radius:50%;margin:0 auto 1rem;background:var(--c);border:4px solid var(--s);display:grid;place-items:center;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:1.3rem;color:var(--w);position:relative}
+.st:nth-child(2n) .dot{border-color:var(--y)}.st:nth-child(3n) .dot{border-color:var(--w)}
+.st h3{font-size:1.15rem;color:var(--y);margin-bottom:.4rem}
+.st p{margin:0;font-size:.9rem;color:var(--s)}
+#contact{background:var(--y);text-align:center;border-bottom:0}
+#contact h2{font-size:clamp(2.4rem,6vw,4.6rem)}
+#contact p{max-width:34rem;margin:0 auto 2rem;font-size:1.1rem}
+.mail{margin-top:1.2rem;font-weight:700}
+footer{background:var(--c);color:var(--s);padding:2rem 0;border-top:2px solid var(--k)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:1rem 1.5rem;justify-content:space-between;align-items:center;font-size:.9rem}
+footer nav{gap:.6rem;flex-wrap:wrap}
+footer nav a{border:2px solid #555;background:var(--g);padding:.35rem .8rem;color:var(--w)}
+footer nav a:hover{background:var(--y);color:var(--k);border-color:var(--k);text-decoration:none}
+@media(max-width:900px){
+header nav{display:none}
+.hero .wrap,.about{grid-template-columns:1fr}
+.grid3{grid-template-columns:1fr}
+.tl{grid-template-columns:1fr;gap:2rem}.tl::before{display:none}
+.hero{padding-top:7.5rem}
+}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<a class="logo" href="#home"><i>⚡</i>arpit.</a>
+<nav><a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#journey">Journey</a><a href="#contact">Contact</a></nav>
+<a class="btn sm" href="#contact">Get in touch</a>
+</div></header>
+
+<section id="home" class="hero dots"><div class="wrap">
+<div>
+<span class="pill">COMPUTER SCIENCE STUDENT · ML / AI</span>
+<h1>Building <span class="out">intelligent</span> things that matter.</h1>
+<p>I’m Arpit Baliyan, a B.Tech student at IIIT Sonepat interested in machine learning, deep learning, and agentic AI. I enjoy turning ideas into practical systems — from computer vision to retrieval-augmented applications.</p>
+<div class="cta"><a class="btn" href="#projects">Explore my work</a><a class="btn w" href="#contact">Get in touch</a></div>
+</div>
+<div class="mock"><div class="bar"><b></b><b></b><b></b></div>
+<div class="mg">
+<div class="d"><small>CGPA</small><strong>9.2/10</strong></div>
+<div><small>Codeforces peak</small><strong>1623</strong></div>
+<div class="full"><small>Projects shipped</small><div class="bars"><span style="height:35%"></span><span style="height:55%"></span><span style="height:45%"></span><span style="height:75%"></span><span style="height:60%"></span><span style="height:95%"></span></div></div>
+</div></div>
+</div></section>
+
+<div class="marq" aria-hidden="true"><div>
+<span>Machine Learning</span><span>Deep Learning</span><span>Agentic AI</span><span>Computer Vision</span><span>RAG</span><span>GenAI</span><span>Machine Learning</span><span>Deep Learning</span><span>Agentic AI</span><span>Computer Vision</span><span>RAG</span><span>GenAI</span>
+</div></div>
+
+<section id="about"><div class="wrap about">
+<div>
+<div class="tag">About</div>
+<h2>Curious by nature. Builder by choice.</h2>
+<p>I’m pursuing a B.Tech at the Indian Institute of Information Technology, Sonepat. I like understanding how algorithms work under the hood and building them into systems that solve real problems.</p>
+<p>Alongside ML, I bring a strong problem-solving foundation from competitive programming. I have also explored full-stack development, which helps me take projects beyond experiments and think about usable end-to-end solutions.</p>
+<p>Currently, I’m especially interested in machine learning, deep learning, computer vision, GenAI, and agentic systems.</p>
+</div>
+<div class="stats">
+<div class="stat"><strong>98</strong><span>JEE percentile</span></div>
+<div class="stat"><strong>1623</strong><span>Codeforces peak · Expert</span></div>
+<div class="stat"><strong>1902</strong><span>CodeChef peak rating</span></div>
+<div class="stat"><strong>Knight</strong><span>LeetCode peak · top 2.33%</span></div>
+</div>
+</div></section>
+
+<section id="projects"><div class="wrap">
+<div class="tag">Selected Work</div><h2>Projects</h2>
+<div class="grid3">
+<article class="card"><div class="ico">01</div><h3>YouTube Q&amp;A Chrome Extension</h3><div class="cat">GenAI · RAG</div><ul><li>Question-answering workflow over YouTube videos</li><li>Transcript processing and per-video caching</li><li>Text embeddings and vector search</li><li>LLM-based answers</li></ul><div class="chips"><span>FastAPI</span><span>FAISS</span><span>OpenAI embeddings</span><span>GPT-4.1-mini</span></div></article>
+<article class="card"><div class="ico">02</div><h3>Intelligent Traffic Management</h3><div class="cat">Computer Vision</div><ul><li>Multi-road traffic monitoring</li><li>Vehicle detection and tracking</li><li>Vehicle flow estimation</li><li>Adaptive green-light timing</li></ul><div class="chips"><span>YOLOv8</span><span>OpenCV</span><span>ByteTrack</span></div></article>
+<article class="card"><div class="ico">03</div><h3>Building Segmentation</h3><div class="cat">Deep Learning</div><ul><li>U-Net++ image segmentation</li><li>Ground-truth preparation and image resizing</li><li>Model evaluation</li><li>IoU-based assessment</li></ul><div class="chips"><span>PyTorch</span><span>U-Net++</span><span>Image Segmentation</span></div></article>
+<article class="card"><div class="ico">04</div><h3>Customer Churn Prediction</h3><div class="cat">Machine Learning</div><ul><li>Supervised learning</li><li>Data preparation</li><li>Feature analysis</li><li>Predictive modelling</li></ul><div class="chips"><span>Python</span><span>Machine Learning</span><span>EDA</span></div></article>
+<article class="card"><div class="ico">05</div><h3>ML Algorithms in C++</h3><div class="cat">ML from Scratch</div><ul><li>Matrix operations</li><li>Loss functions and optimizers</li><li>Regression</li><li>Core ML building blocks from scratch</li></ul><div class="chips"><span>C++</span><span>CMake</span><span>Linear Algebra</span><span>Optimization</span></div></article>
+<article class="card"><div class="ico">06</div><h3>Trader Behaviour Analysis</h3><div class="cat">Data Science</div><ul><li>Trading activity and market sentiment analysis</li><li>Trade frequency and holding time</li><li>Drawdown and position sizing</li></ul><div class="chips"><span>Python</span><span>Data Analysis</span><span>Feature Engineering</span></div></article>
+</div></div></section>
+
+<section id="skills"><div class="wrap">
+<div class="tag">Skills &amp; Tools</div><h2>What I work with</h2>
+<div class="grid3">
+<div class="card"><h3>ML &amp; AI</h3><br><div class="chips"><span>Machine Learning</span><span>Deep Learning</span><span>Computer Vision</span><span>RAG</span><span>GenAI</span><span>Agentic AI</span><span>PyTorch</span><span>FAISS</span><span>OpenCV</span></div></div>
+<div class="card"><h3>Programming</h3><br><div class="chips"><span>C++</span><span>Python</span><span>Java</span><span>JavaScript</span><span>SQL</span></div></div>
+<div class="card" style="background:var(--c);color:var(--w)"><h3>Engineering</h3><br><div class="chips"><span>React</span><span>Node.js</span><span>FastAPI</span><span>MongoDB</span><span>Git</span><span>DVC</span></div></div>
+</div></div></section>
+
+<section id="journey"><div class="wrap">
+<div class="tag" style="color:var(--s)">Experience</div><h2>My journey so far</h2>
+<div class="tl">
+<div class="st"><div class="dot">01</div><h3>Education</h3><p>IIIT Sonepat<br>B.Tech, Computer Science and Engineering</p></div>
+<div class="st"><div class="dot">02</div><h3>Full Stack Intern</h3><p>Dualite Technology · Dec–Mar, four months. Internal tools, marketing templates, new product initiatives.</p></div>
+<div class="st"><div class="dot">03</div><h3>Hackathon</h3><p>1st Place, TIC Startup Hackathon 2025. Team Dream2Demo — Nari Suraksha Saathi.</p></div>
+<div class="st"><div class="dot">04</div><h3>Competitive Programming</h3><p>Codeforces Expert · CodeChef peak 1902 · LeetCode Knight.</p></div>
+<div class="st"><div class="dot">05</div><h3>Community</h3><p>Organised CodeChef-style DSA contests with 100+ teams.</p></div>
+</div></div></section>
+
+<section id="contact"><div class="wrap">
+<div class="tag">Have an idea or opportunity?</div>
+<h2>Let’s build something useful.</h2>
+<p>I’m open to connecting about ML, AI, data science, and engineering opportunities.</p>
+<a class="btn" href="mailto:arpitbaliyan1000@gmail.com">Email me</a>
+<div class="mail">arpitbaliyan1000@gmail.com</div>
+</div></section>
+
+<footer><div class="wrap">
+<div>© <span id="yr"></span> Arpit Baliyan · <a href="mailto:arpitbaliyan1000@gmail.com">arpitbaliyan1000@gmail.com</a></div>
+<!-- Replace each # below with your real profile URL -->
+<nav><a href="#" target="_blank" rel="noopener">LinkedIn</a><a href="#" target="_blank" rel="noopener">LeetCode</a><a href="#" target="_blank" rel="noopener">Codeforces</a><a href="#" target="_blank" rel="noopener">CodeChef</a></nav>
+</div></footer>
+<script>document.getElementById('yr').textContent=new Date().getFullYear();</script>
+</body>
+</html>
